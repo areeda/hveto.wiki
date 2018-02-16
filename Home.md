@@ -1,3 +1,3 @@
 # Joe's hVeto projects
 
-[Safety study design]<safetyDesign>
+[Safety study design]</Safety-study-design>
