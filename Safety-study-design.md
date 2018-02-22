@@ -8,8 +8,8 @@ This is a general outline of changes to the Python hVeto to handle safety studie
   * A program creates segments with a fixed, settable window around each injection
 * The unsafe channel list will be ignored. Thus the same configuration file can be used.
 * The configuration file will have two additional parameters
-  * Unsafe cut off significance
-  * Number of unsafe plots.
+  * Unsafe cut off significance (safety_cutoff)
+  * Number of unsafe plots (safety_plot_count)
 * The hVeto processing rounds will proceed normally except
   * At the end of the round the winning channel will be removed like an unsafe channel but the glitches identified will not be removed.
   * If the number of unsafe plots has been satisfied the round will be listed but additional plots will not be created.
