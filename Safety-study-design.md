@@ -3,8 +3,8 @@
 This is a general outline of changes to the Python hVeto to handle safety studies.
  
 * There will be a command line option to put hVeto into "safety – study" mode.
-* Segments will be define à la the O2 Gravity Spy runs.
-  * We create a CSV file with [at least] the times of injections.  It would be nice if the injector created the file with Frequency and SNR
+* We will use one segment defined by the start and end of the analysis
+* Frequency and SNR
   * A program creates segments with a fixed, settable window around each injection
 * The unsafe channel list will be ignored. Thus the same configuration file can be used.
 * The configuration file will have two additional parameters
